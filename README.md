@@ -1,6 +1,6 @@
 # Oi, eu sou a Bruna 👋
 
-Engenheira de Software e desenvolvedora front-end, com cerca de 3 anos de experiência em aplicações web com **Angular** e **TypeScript**. Hoje trabalho na **SmartGreen**, com sistemas para cidades inteligentes.
+Engenheira de Software e desenvolvedora front-end, com 4 anos de experiência em aplicações web com **Angular** e **TypeScript**. Hoje trabalho na **SmartGreen**, com sistemas para cidades inteligentes.
 
 Gosto de atuar entre o design e o código: da definição do design system no Figma à construção da interface.
 
@@ -27,4 +27,4 @@ Gosto de atuar entre o design e o código: da definição do design system no Fi
 
 ## Formação
 
-Bacharelado em Engenharia de Software
+Bacharelado em Engenharia de Software · UniSenai PR
